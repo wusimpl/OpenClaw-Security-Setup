@@ -4,10 +4,12 @@
 
 它的目标很简单：让 OpenClaw 正确创建这 4 个交付物：
 
-1. `~/.openclaw/scripts/backup-config.sh`
-2. `~/.openclaw/scripts/nightly-audit.sh`
+1. 配置备份脚本
+2. 夜间安全审计脚本
 3. `OpenClaw配置备份` 定时任务
 4. `OpenClaw夜间安全审计` 定时任务
+
+并且兼容 macOS、Linux、Windows。
 
 灵感参考：
 https://github.com/slowmist/openclaw-security-practice-guide
