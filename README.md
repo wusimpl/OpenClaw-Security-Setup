@@ -11,7 +11,7 @@
 
 并且兼容 macOS、Linux、Windows。
 
-灵感参考：
+参考来源：
 https://github.com/slowmist/openclaw-security-practice-guide
 
 ## 你该怎么用
@@ -153,12 +153,6 @@ Windows：
 - 不要把 macOS / Linux 的命令硬套到 Windows
 - 不要把 Windows 方案硬套到 macOS / Linux
 - 以“实际落地 + 实际验证”为完成标准
-```
-
-如果它没有按要求做，就再补一句：
-
-```text
-不要只讲方案。按“检查现状 → 汇报 → 执行下一步”的节奏推进；已有同类实现优先复用或修正；完成后必须实际验证，不要只说“已创建”。
 ```
 
 ## 这东西会创建什么
